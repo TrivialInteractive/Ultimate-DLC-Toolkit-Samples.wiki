@@ -13,3 +13,6 @@ This section covers the basics to get you quickly up and running with DLC Toolki
 * [Example 7 - Unload DLC](https://github.com/TrivialInteractive/Ultimate-DLC-Toolkit-Samples/blob/main/Samples/Code%20Examples/00%20Getting%20Started/EX07_UnloadDLC.md)
 * [Example 8 - Load DLC Assets](https://github.com/TrivialInteractive/Ultimate-DLC-Toolkit-Samples/blob/main/Samples/Code%20Examples/00%20Getting%20Started/Ex08_LoadDLCAssets.md)
 * [Example 9 - Load DLC Scenes](https://github.com/TrivialInteractive/Ultimate-DLC-Toolkit-Samples/blob/main/Samples/Code%20Examples/00%20Getting%20Started/Ex09_LoadDLCScenes.md)
+* [Example 10 - Load DLC Batch](https://github.com/TrivialInteractive/Ultimate-DLC-Toolkit-Samples/blob/main/Samples/Code%20Examples/00%20Getting%20Started/Ex10_LoadBatch.md)
+* [Example 11 - Unload DLC Batch](https://github.com/TrivialInteractive/Ultimate-DLC-Toolkit-Samples/blob/main/Samples/Code%20Examples/00%20Getting%20Started/Ex11_UnloadBatch.md)
+* [Example 12 - Install DLC On Demand](https://github.com/TrivialInteractive/Ultimate-DLC-Toolkit-Samples/blob/main/Samples/Code%20Examples/00%20Getting%20Started/Ex12_InstallOnDemand.md)
