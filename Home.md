@@ -45,3 +45,4 @@ This section covers some code samples for advanced users.
 
 * [Example 1 - Custom DRM Provider](https://github.com/TrivialInteractive/Ultimate-DLC-Toolkit-Samples/blob/main/Samples/Code%20Examples/03%20Advanced%20Samples/Ex01_CustomDRMProvider.md)
 * [Example 2 - Check Test Mode](https://github.com/TrivialInteractive/Ultimate-DLC-Toolkit-Samples/blob/main/Samples/Code%20Examples/03%20Advanced%20Samples/Ex02_CheckTestMode.md)
+* [Example 3 - Async / Await](https://github.com/TrivialInteractive/Ultimate-DLC-Toolkit-Samples/blob/main/Samples/Code%20Examples/03%20Advanced%20Samples/Ex03_AsyncAwait.md)
